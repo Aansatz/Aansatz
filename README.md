@@ -5,7 +5,7 @@
 
 My primary research is in theoretical physics, focusing on classical and modified theories of gravity, differential geometry, and the geometric structure of black hole spacetimes.
 
-Alongside my core theoretical work, I use GitHub as a computational sandbox to explore niche, cross-disciplinary problems spanning relativistic astrophysics, particle transport, mathematical physics, and locally deployed AI systems. I favor first-principles formulations, analytical transparency, and self-contained numerical implementations.
+Alongside my core theoretical work, I use GitHub as a computational sandbox to explore niche, cross-disciplinary problems spanning quantum computing, relativistic astrophysics, particle transport, and locally deployed AI systems. I favor first-principles formulations, analytical transparency, and self-contained numerical implementations.
 
 ---
 
@@ -22,9 +22,10 @@ Alongside my core theoretical work, I use GitHub as a computational sandbox to e
 
 Outside my primary research in gravitation, I apply analytical and numerical methods to selective problems across adjacent and applied fields:
 
+- **Quantum Computing & Foundations of Computation** — Quantum circuits and foundational algorithms, computability boundaries (Turing / quantum halting perspectives), and numerical explorations at the interface of quantum mechanics, chaos, and gravity.
 - **Particle & Radiation Transport** — Monte Carlo detector and transport modeling (`Geant4`).
 - **Applied AI Systems** — Locally deployed, real-time computer-vision and detection workflows.
-- **Numerical Explorations** — Independent computational studies in observational astrophysics, statistical modeling, and spectral statistics.
+- **Numerical Explorations** — Independent computational studies in observational astrophysics and hierarchical statistical modeling.
 
 ---
 
@@ -40,6 +41,6 @@ These repositories represent standalone numerical explorations pursued alongside
 
 ## Tools & Environment
 
-- **Symbolic & Analytical:** `SageMath`, Wolfram Language (`Mathematica`), `LaTeX`
+- **Symbolic & Analytical:** `SageMath`, Wolfram Language (`Mathematica`, `QuantumFramework`), `LaTeX`
 - **Numerical & Simulation:** Python (`NumPy`, `SciPy`, `Matplotlib`), `Geant4`, Linux / WSL
 - **Applied:** Local AI / computer-vision detection workflows
