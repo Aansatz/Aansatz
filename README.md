@@ -3,6 +3,7 @@
 **Theoretical Physicist — Classical & Modified Gravity, Black Hole Spacetimes**  
 [LinkedIn](https://www.linkedin.com/in/mehmet-cem-ate%C5%9F-7337b63bb/) 
 [ORCID](https://orcid.org/0009-0008-0413-4838)
+
 My primary research is in theoretical physics, focusing on classical and modified theories of gravity, differential geometry, and the geometric structure of black hole spacetimes.
 
 Alongside my core theoretical work, I use GitHub as a computational sandbox to explore niche, cross-disciplinary problems spanning quantum computing, relativistic astrophysics, particle transport, and locally deployed AI systems. I favor first-principles formulations, analytical transparency, and self-contained numerical implementations.
