@@ -1,7 +1,7 @@
 # Mehmet Cem Ateş
 
 **Theoretical Physicist — Classical & Modified Gravity, Black Hole Spacetimes**  
-[LinkedIn](https://www.linkedin.com/in/mehmet-cem-ate%C5%9F-7337b63bb/) · GitHub: [@Aansatz](https://github.com/Aansatz)
+[LinkedIn](https://www.linkedin.com/in/mehmet-cem-ate%C5%9F-7337b63bb/) 
 
 My primary research is in theoretical physics, focusing on classical and modified theories of gravity, differential geometry, and the geometric structure of black hole spacetimes.
 
